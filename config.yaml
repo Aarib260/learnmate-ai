@@ -1,0 +1,20 @@
+cookie:
+  expiry_days: 30
+  key: random_signature_key_123
+  name: learnmate_ai_cookie
+credentials:
+  usernames:
+    '75':
+      email: JohnDoe@gmail.com
+      name: John Doe
+      password: $2b$12$1UoqUHBynWFv/ub8wTO9SOb6iCcikAL7uv1YXl2/p2GtQd9K2AnN6
+    '751':
+      email: JohnDoe11@gmail.com
+      name: John tr
+      password: $2b$12$funjpOx/ZsXKw0/.eiaLB.EOINyKLj.Cd8hKj4JM/Rct.QD20LbTK
+    Nigger:
+      email: Nigger@gmail.com
+      name: Nigger
+      password: $2b$12$bpMxdprHkUaeCPzW3EUghOi3ZBvXGWyRC5hNqe1TbbbtRR7vN9INS
+preauthorized:
+  emails: []

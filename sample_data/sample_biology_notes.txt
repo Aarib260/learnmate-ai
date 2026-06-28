@@ -1,0 +1,39 @@
+CELL BIOLOGY — INTRODUCTION
+
+1. The Cell Theory
+All living organisms are composed of cells. The cell is the basic unit of structure and function in living things. Cells arise from pre-existing cells through division.
+
+2. Types of Cells
+Prokaryotic cells: Simple cells without a nucleus, found in bacteria and archaea. Their genetic material floats freely in the cytoplasm.
+Eukaryotic cells: Complex cells with a true nucleus, found in animals, plants, fungi, and protists. Genetic material is enclosed within a nuclear membrane.
+
+3. Cell Organelles
+- Nucleus: Controls cell activities and contains DNA.
+- Mitochondria: Produces energy (ATP) through respiration. Known as the "powerhouse of the cell."
+- Ribosomes: Synthesize proteins.
+- Endoplasmic Reticulum (ER): Transports materials; rough ER has ribosomes, smooth ER does not.
+- Golgi Apparatus: Packages and ships proteins.
+- Cell Membrane: Controls what enters and exits the cell, made of a phospholipid bilayer.
+- Cell Wall: Found in plant cells, provides structural support (made of cellulose).
+- Chloroplasts: Found in plant cells, site of photosynthesis.
+
+4. Cellular Respiration
+Cellular respiration converts glucose and oxygen into ATP, carbon dioxide, and water.
+Equation: C6H12O6 + 6O2 → 6CO2 + 6H2O + ATP
+This process occurs in the mitochondria and has three main stages: glycolysis, the Krebs cycle, and the electron transport chain.
+
+5. Photosynthesis
+Plants convert light energy into chemical energy stored in glucose.
+Equation: 6CO2 + 6H2O + light energy → C6H12O6 + 6O2
+This occurs in the chloroplasts, specifically using chlorophyll to absorb light.
+
+6. Cell Division
+Mitosis: Produces two identical daughter cells, used for growth and repair.
+Meiosis: Produces four genetically different gametes (sex cells), used for reproduction.
+
+7. DNA and Genetics
+DNA (deoxyribonucleic acid) carries genetic information using four bases: Adenine (A), Thymine (T), Cytosine (C), and Guanine (G). A pairs with T, and C pairs with G. DNA is organized into structures called chromosomes.
+
+8. Osmosis and Diffusion
+Diffusion: Movement of particles from high to low concentration.
+Osmosis: Movement of water across a semi-permeable membrane from low to high solute concentration.
